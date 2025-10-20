@@ -1,0 +1,81 @@
+:root {
+  font-family: system-ui, Arial;
+  background: #f7fafc;
+  color: #111;
+}
+
+.container {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+
+h1 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 10px;
+  margin-top: 6px;
+  box-sizing: border-box;
+  border: 1px solid #d6dbe0;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+select, input[type="number"], input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: 1px solid #d6dbe0;
+  border-radius: 6px;
+}
+
+.buttons {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.options {
+  display: none;
+  margin-top: 8px;
+}
+
+.result-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.notes {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 0.95rem;
+}

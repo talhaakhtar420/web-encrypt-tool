@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Web Text Encryption Tool</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Web-Based Text Encryption Tool</h1>
+
+    <label>Plain text</label>
+    <textarea id="plaintext" placeholder="Enter text to encrypt..."></textarea>
+
+    <label>Algorithm</label>
+    <select id="algorithm">
+      <option value="">-- choose an algorithm --</option>
+      <option value="caesar">Caesar Cipher</option>
+      <option value="base64">Base64</option>
+      <option value="aes">AES (symmetric)</option>
+      <option value="sha256">SHA-256 (hash)</option>
+    </select>
+
+    <div id="optionsArea">
+      <div id="caesarOptions" class="options">
+        <label>Shift (integer)</label>
+        <input id="shift" type="number" value="3" />
+      </div>
+
+      <div id="aesOptions" class="options">
+        <label>Passphrase (for AES)</label>
+        <input id="passphrase" type="password" placeholder="enter a passphrase" />
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="encryptBtn">Encrypt</button>
+      <button id="decryptBtn">Decrypt</button>
+    </div>
+
+    <label>Result</label>
+    <textarea id="result" readonly placeholder="Ciphertext or plaintext result will appear here"></textarea>
+    <div class="result-actions">
+      <button id="copyBtn">Copy</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <section class="notes">
+      <h3>Notes</h3>
+      <ul>
+        <li>SHA-256 is one-way — cannot be decrypted.</li>
+        <li>Use AES for strong encryption with a passphrase.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
